@@ -2,7 +2,7 @@
 
 - **Họ tên: Quách Trần Anh**
 - **Lớp: CNTT1**
-- **Link repository:**
+- **Link repository:https://github.com/thanhcatthugian/CNTT1_IT301_MiniProject01**
 - **Máy đo (CPU, hệ điều hành) và phiên bản Python:Windows 10,Python 3.11**
 
 ## 1. Lựa chọn cấu trúc dữ liệu
